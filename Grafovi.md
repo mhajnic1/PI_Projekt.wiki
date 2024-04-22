@@ -39,7 +39,7 @@ Svaki zadatak ima svoje trajanje i svoje preduvjete. U koliko svi preduvijeti je
 ![Blank diagram](https://github.com/mhajnic1/PI_Projekt/assets/44996650/5b10b0bc-a32f-4506-bd8b-66150deb2179)
 
 
-### Tablica zadataka
+### Tablica zadataka sa trajanjem i preduvjetima
 
 <br>
 
